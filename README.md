@@ -1,14 +1,7 @@
 # Gourmet Table Cloth
 
-A responsive product landing page for Gourmet Table Cloth, a reusable, waterproof, wipe-clean tablecloth. The page includes an interactive food prompt that places a matching emoji dish on a styled table setting, responsive product highlights, and an optional Doraemon music control.
+A responsive Y2K tech inspired landing page for Gourmet Table Cloth. The one-line product pitch is: “A spillproof tablecloth that turns every meal into a little occasion.”
 
-## Run locally
+The table generator lets visitors enter a dish and see it appear on the table. It has clear ready, loading, served and input-needed states, along with fast food suggestions. A muted, looping YouTube video plays as an ambient hero background where browser autoplay allows it.
 
-Open `index.html` in a modern browser. Google Fonts and the official Gen Hoshino Doraemon music video are loaded from their respective services; music starts only after the visitor uses the play control.
-
-## Features
-
-- Responsive editorial-style landing page with CSS illustrated table settings.
-- Food entry and quick suggestions place a dish on the table with a small arrival animation.
-- Built-in food matching for common dishes, with a fallback for other entries.
-- User-controlled Doraemon music via an official YouTube embed. Audio may be blocked when offline or by browser privacy settings.
+Open `index.html` in a modern browser. The page uses Google Fonts and the requested YouTube video as external assets.
