@@ -1,14 +1,14 @@
-Gadget Name: Gourmet Table Cloth
+# Gourmet Table Cloth
 
-Problem it Solves: Traditional tablecloths are prone to food stains, liquid spills, and dirt, making dining tables difficult to maintain and clean.
+A responsive product landing page for Gourmet Table Cloth, a reusable, waterproof, wipe-clean tablecloth. The page includes an interactive food prompt that places a matching emoji dish on a styled table setting, responsive product highlights, and an optional Doraemon music control.
 
-How It Solves It: Gourmet Table Cloth is designed to protect dining tables using a spill-resistant, easy-to-clean surface that prevents liquids and food particles from damaging the table.
+## Run locally
 
-Key Features:
-- Waterproof and stain-resistant material.
-- Easy to wipe and clean.
-- Reusable and durable.
-- Attractive designs to enhance table aesthetics.
-- Protects the table from scratches, spills, and stains.
-- Suitable for everyday dining and special occasions.
-Name: Sahithi Kona, 3rd sem , CSE
+Open `index.html` in a modern browser. Google Fonts and the official Gen Hoshino Doraemon music video are loaded from their respective services; music starts only after the visitor uses the play control.
+
+## Features
+
+- Responsive editorial-style landing page with CSS illustrated table settings.
+- Food entry and quick suggestions place a dish on the table with a small arrival animation.
+- Built-in food matching for common dishes, with a fallback for other entries.
+- User-controlled Doraemon music via an official YouTube embed. Audio may be blocked when offline or by browser privacy settings.
